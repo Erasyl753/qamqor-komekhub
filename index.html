@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KomekHub — Open-source volunteer coordination</title>
+<meta name="description" content="KomekHub: free open-source board for requests, offers, matching and public reports. SDG 10 · SDG 11.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home">KOMEK<b>HUB</b></a>
+  <nav>
+    <a href="#board" data-i18n="nav_board"></a>
+    <a href="#report" data-i18n="nav_report"></a>
+    <a href="#about" data-i18n="nav_about"></a>
+  </nav>
+  <div class="langs" id="langs"><button data-l="kk">KZ</button><button data-l="ru">RU</button><button data-l="en">EN</button></div>
+</header>
+
+<section class="hero" id="home">
+  <p class="tag">DPG · SDG 10 · SDG 11 · QAMQOR TECH</p>
+  <h1 data-i18n="h1"></h1>
+  <p class="lead" data-i18n="lead"></p>
+  <div class="cta"><a class="btn" href="#add" data-i18n="cta1"></a><a class="btn ghost" href="#board" data-i18n="cta2"></a></div>
+</section>
+
+<section class="steps">
+  <div><span>01</span><h3 data-i18n="s1"></h3><p data-i18n="s1d"></p></div>
+  <div><span>02</span><h3 data-i18n="s2"></h3><p data-i18n="s2d"></p></div>
+  <div><span>03</span><h3 data-i18n="s3"></h3><p data-i18n="s3d"></p></div>
+  <div><span>04</span><h3 data-i18n="s4"></h3><p data-i18n="s4d"></p></div>
+</section>
+
+<section id="add" class="wrap">
+  <h2 data-i18n="add_t"></h2>
+  <form id="form" class="form">
+    <select name="type" required>
+      <option value="request" data-i18n="t_req"></option>
+      <option value="offer" data-i18n="t_off"></option>
+    </select>
+    <input name="title" required maxlength="60" data-ph="f_title">
+    <input name="place" required maxlength="50" data-ph="f_place">
+    <select name="cat">
+      <option value="water" data-i18n="c_water"></option>
+      <option value="food" data-i18n="c_food"></option>
+      <option value="shelter" data-i18n="c_shelter"></option>
+      <option value="transport" data-i18n="c_transport"></option>
+      <option value="medical" data-i18n="c_medical"></option>
+      <option value="other" data-i18n="c_other"></option>
+    </select>
+    <input name="qty" type="number" min="1" value="1" required>
+    <select name="urgent">
+      <option value="0" data-i18n="u_norm"></option>
+      <option value="1" data-i18n="u_urg"></option>
+    </select>
+    <select name="prio">
+      <option value="" data-i18n="p_none"></option>
+      <option value="elderly" data-i18n="p_eld"></option>
+      <option value="children" data-i18n="p_chi"></option>
+      <option value="disabled" data-i18n="p_dis"></option>
+    </select>
+    <button class="btn" type="submit" data-i18n="f_submit"></button>
+  </form>
+</section>
+
+<section id="board" class="wrap">
+  <h2 data-i18n="board_t"></h2>
+  <div class="filters">
+    <input id="q" data-ph="search">
+    <select id="ft"><option value="" data-i18n="all"></option><option value="request" data-i18n="t_req"></option><option value="offer" data-i18n="t_off"></option></select>
+    <select id="fs"><option value="" data-i18n="all_st"></option><option value="open" data-i18n="st_open"></option><option value="collected" data-i18n="st_collected"></option><option value="onway" data-i18n="st_onway"></option><option value="delivered" data-i18n="st_delivered"></option></select>
+  </div>
+  <div id="cards" class="cards"></div>
+</section>
+
+<section id="report" class="wrap">
+  <h2 data-i18n="rep_t"></h2>
+  <p class="muted" data-i18n="rep_d"></p>
+  <div class="stats" id="stats"></div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="cta"><button class="btn ghost" id="csv" data-i18n="csv"></button><button class="btn ghost" id="reset" data-i18n="reset"></button></div>
+</section>
+
+<section id="about" class="wrap about">
+  <div><h2 data-i18n="dpg_t"></h2><ul id="dpg"></ul></div>
+  <div><h2 data-i18n="sdg_t"></h2><p><b>SDG 10</b> — <span data-i18n="sdg10"></span></p><p><b>SDG 11</b> — <span data-i18n="sdg11"></span></p></div>
+</section>
+
+<footer>KomekHub · QAMQOR TECH · MIT License · <a href="https://github.com/Erasyl753" target="_blank" rel="noopener">GitHub</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
