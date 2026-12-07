@@ -135,7 +135,7 @@ For more information, check out [LICENSE](LICENSE).
 
 | Member | Role |
 |---|---|
-Yerasyl Nuraddinov is a Project Lead in the Research and Prototype Development department. |
+Yerasyl Nuraddinov | Project Lead in the Research and Prototype Development department. |
 Ali Alessov | Documentation, Open Source Practices and Quality Assurance |
 
 ## AI Usage Disclosure
